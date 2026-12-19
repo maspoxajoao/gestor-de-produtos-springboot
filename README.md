@@ -118,4 +118,4 @@ src/main/java/com/produtoapi/
 
 ## Autor
 
-**João Victor** · [LinkedIn](https://www.linkedin.com/in/jvbraga-dev/)
+**João Victor** · [LinkedIn](https://www.linkedin.com/in/joaovictorbragasoares/)
